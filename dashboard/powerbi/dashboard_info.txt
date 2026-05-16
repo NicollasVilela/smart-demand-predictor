@@ -1,0 +1,2 @@
+Dashboard Power BI para visualização de previsões,
+indicadores de vendas e métricas de demanda.
